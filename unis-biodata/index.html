@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Cursos · Ruiz-Chután</title>
+<style>
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#EAF4FB;font-family:"Helvetica Neue",Arial,sans-serif;color:#2D3436}
+.caja{background:#fff;width:340px;padding:38px 34px;border-radius:10px;box-shadow:0 6px 24px rgba(26,82,118,.18);text-align:center}
+h1{margin:0 0 8px;font-size:1.35em;color:#1A5276}p{margin:0 0 20px;font-size:.92em;color:#5d6d7e}
+input[type=password]{width:100%;box-sizing:border-box;padding:12px 14px;border:1px solid #c8d6df;border-radius:6px;font-size:15px;background:#f7fafc}
+label{display:block;text-align:left;margin:12px 0 16px;font-size:.88em;color:#5d6d7e}
+button{width:100%;padding:12px;border:0;border-radius:6px;background:#1A5276;color:#fff;font-size:15px;font-weight:700;cursor:pointer}
+button:hover{background:#2980B9}#error{color:#C0392B;font-size:.9em;margin-top:12px;min-height:1.2em}
+</style>
+</head>
+<body>
+<form class="caja" id="f" style="display:none">
+  <h1>Cursos · Ruiz-Chután</h1>
+  <p>Escribe la contraseña de tu cohorte para ver los materiales del curso.</p>
+  <input type="password" id="clave" placeholder="Contraseña" autocomplete="current-password" autofocus>
+  <label><input type="checkbox" id="recordar" checked> Recordarme en este equipo</label>
+  <button type="submit">Entrar</button>
+  <div id="error"></div>
+</form>
+<script>
+var SAL="Ca8d2+KRDMzSDthzmTW/SQ==", ITER=600000, DIAS=30, IV="1qhyUnXyWtySz4av", DATOS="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", LLAVE="cursos-ruiz-chutan";
+function bytes(b){var s=atob(b),u=new Uint8Array(s.length);for(var i=0;i<s.length;i++)u[i]=s.charCodeAt(i);return u;}
+function aB64(buf){var u=new Uint8Array(buf),s="";for(var i=0;i<u.length;i++)s+=String.fromCharCode(u[i]);return btoa(s);}
+async function derivar(clave){
+  var base=await crypto.subtle.importKey("raw",new TextEncoder().encode(clave),"PBKDF2",false,["deriveBits"]);
+  return crypto.subtle.deriveBits({name:"PBKDF2",salt:bytes(SAL),iterations:ITER,hash:"SHA-256"},base,256);}
+async function abrir(crudo){
+  var k=await crypto.subtle.importKey("raw",crudo,"AES-GCM",false,["decrypt"]);
+  var t=await crypto.subtle.decrypt({name:"AES-GCM",iv:bytes(IV)},k,bytes(DATOS));
+  var doc=new TextDecoder().decode(t);
+  if(document.readyState!=="complete")await new Promise(function(r){addEventListener("load",r);});
+  document.open();document.write(doc);document.close();}
+(async function(){
+  try{var g=JSON.parse(localStorage.getItem(LLAVE)||"null");
+    if(g&&g.v>Date.now()){await abrir(bytes(g.k));return;}}catch(e){localStorage.removeItem(LLAVE);}
+  document.getElementById("f").style.display="block";document.getElementById("clave").focus();
+})();
+document.getElementById("f").onsubmit=async function(e){
+  e.preventDefault();var err=document.getElementById("error");err.textContent="";
+  try{var crudo=await derivar(document.getElementById("clave").value);
+    if(document.getElementById("recordar").checked)
+      localStorage.setItem(LLAVE,JSON.stringify({k:aB64(crudo),v:Date.now()+DIAS*86400000}));
+    await abrir(crudo);}
+  catch(x){err.textContent="Contraseña incorrecta";localStorage.removeItem(LLAVE);}
+};
+</script>
+</body>
+</html>
